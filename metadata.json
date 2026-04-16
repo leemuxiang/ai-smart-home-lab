@@ -1,0 +1,5 @@
+{
+  "name": "AI Smart Home Lab",
+  "description": "基于 Gemini Function Calling 的智能家居实验室，支持动态环境模拟与 SQLite 决策日志。",
+  "requestFramePermissions": []
+}
